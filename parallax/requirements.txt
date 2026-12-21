@@ -1,0 +1,5 @@
+Pillow>=10.1
+numpy>=1.26
+librosa>=0.10
+pygame-ce>=2.5
+pytest>=8.0

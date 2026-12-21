@@ -1,0 +1,1888 @@
+{
+  "template_name": "Stellar Theory Default",
+  "description": "Factory live-band rough mix template (calibrated from multi-mic live studio mixes with tight bass clarity, balanced drums, and subtle CCIR tape/Pultec warmth).",
+  "sample_rate": 48000,
+  "headroom_target_db": -6.0,
+  "max_eq_db": 4.0,
+  "comp_engine": "uad",
+  "warmth": "subtle",
+  "daw": "all",
+  "songs": [
+    "Factory Live-Band Calibration (5-Song Average)"
+  ],
+  "bus_anchors": {},
+  "busses": {
+    "bass": {
+      "bus_name": "bass",
+      "song_count": 5,
+      "songs_included": [
+        "Factory Calibration"
+      ],
+      "anchor_note": "Factory live-band voicing",
+      "relative_ref_lufs_db": -0.02,
+      "avg_spectral_delta_db": [
+        -1.44,
+        -2.08,
+        -0.83,
+        2.37,
+        1.96,
+        -1.1,
+        -1.68,
+        -0.9,
+        1.17,
+        3.12,
+        4.95,
+        6.69,
+        2.75,
+        -0.26,
+        1.27,
+        0.59,
+        1.26,
+        0.12,
+        -2.12,
+        -4.05,
+        -6.16,
+        -6.16,
+        -3.61,
+        -1.93,
+        -1.12,
+        -1.74,
+        -2.08,
+        -9.46,
+        -4.65
+      ],
+      "std_spectral_delta_db": [
+        3.96,
+        5.82,
+        6.53,
+        3.67,
+        2.69,
+        4.45,
+        6.35,
+        8.13,
+        5.95,
+        3.54,
+        3.43,
+        4.1,
+        3.3,
+        3.2,
+        3.87,
+        3.32,
+        2.67,
+        1.78,
+        1.3,
+        1.4,
+        2.51,
+        3.1,
+        3.07,
+        4.04,
+        5.27,
+        5.97,
+        6.25,
+        2.06,
+        6.81
+      ],
+      "spectral_fit_err_before_db": 3.14,
+      "spectral_fit_err_after_db": 1.14,
+      "tdr_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": false,
+          "freq_hz": 30.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 147.6,
+          "gain_db": -1.19,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 286.4,
+          "gain_db": 4.0,
+          "q": 1.33
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 2658.2,
+          "gain_db": -4.0,
+          "q": 0.9
+        },
+        {
+          "band": 5,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 4200.0,
+          "gain_db": -2.36,
+          "q": 0.71
+        },
+        {
+          "band": 6,
+          "type": "lowpass",
+          "active": true,
+          "freq_hz": 13500.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "logic_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": false,
+          "freq_hz": 30.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 150.0,
+          "gain_db": -1.21,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 266.8,
+          "gain_db": 4.0,
+          "q": 1.93
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 350.0,
+          "gain_db": 2.98,
+          "q": 2.5
+        },
+        {
+          "band": 5,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 2398.6,
+          "gain_db": -4.0,
+          "q": 1.48
+        },
+        {
+          "band": 6,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 3129.4,
+          "gain_db": -4.0,
+          "q": 1.5
+        },
+        {
+          "band": 7,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 6524.8,
+          "gain_db": -2.47,
+          "q": 0.71
+        },
+        {
+          "band": 8,
+          "type": "lowpass",
+          "active": true,
+          "freq_hz": 13500.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "tdr_nova_settings": {
+        "bands": [
+          {
+            "slot": 1,
+            "type": "low_shelf",
+            "tdr_shape": "Low S",
+            "freq_hz": 147.6,
+            "gain_db": -1.19,
+            "q": 0.71
+          },
+          {
+            "slot": 2,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 286.4,
+            "gain_db": 4.0,
+            "q": 1.33
+          },
+          {
+            "slot": 3,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 2658.2,
+            "gain_db": -4.0,
+            "q": 0.9
+          },
+          {
+            "slot": 4,
+            "type": "high_shelf",
+            "tdr_shape": "High S",
+            "freq_hz": 4200.0,
+            "gain_db": -2.36,
+            "q": 0.71
+          }
+        ],
+        "hp": null,
+        "lp": {
+          "freq_hz": 13500.0,
+          "slope": 12
+        },
+        "comp": null
+      },
+      "pultec_settings": {
+        "plugin_key": "uad_pultec_eqp1a",
+        "plugin_name": "UADx Pultec EQP-1A EQ",
+        "low_freq": "60 CPS",
+        "lf_boost": "1.50",
+        "lf_atten": "2.20",
+        "high_freq": "3 KCS",
+        "hf_boost": "1.50",
+        "hf_q": "5.50"
+      },
+      "tape_settings": {
+        "plugin_key": "uad_oxide_tape",
+        "plugin_name": "UADx Oxide Tape Recorder",
+        "ips": "15 IPS",
+        "emphasis_eq": "CCIR",
+        "input_level": "1.2 dB",
+        "output_level": "-1.2 dB"
+      },
+      "comp": {
+        "enabled": false,
+        "reason": "Bypassed on most songs (0/5 needed bus comp).",
+        "logic_model": "Vintage Opto",
+        "alt_plugin": "UAD Teletronix LA-2A Silver / 1176",
+        "threshold_db": 0.0,
+        "ratio": 3.0,
+        "attack_ms": 20.0,
+        "release_ms": 120.0,
+        "target_gr_db": 0.0,
+        "makeup_db": 0.0
+      },
+      "uad_comp_settings": {},
+      "width": {
+        "enabled": false,
+        "side_gain_db": 0.0,
+        "side_multiplier": 1.0,
+        "spread_pct": 100,
+        "mono_sub_120hz": true,
+        "reverb_side_note": "Reference has +4.4 dB more stereo side energy (likely room/plate reverb or delay send)."
+      },
+      "presets": {}
+    },
+    "drums": {
+      "bus_name": "drums",
+      "song_count": 5,
+      "songs_included": [
+        "Factory Calibration"
+      ],
+      "anchor_note": "",
+      "relative_ref_lufs_db": -2.0,
+      "avg_spectral_delta_db": [
+        -7.74,
+        -2.52,
+        1.88,
+        1.96,
+        1.52,
+        -4.38,
+        -2.06,
+        1.09,
+        -1.2,
+        -0.31,
+        -1.06,
+        -2.87,
+        -3.67,
+        -5.04,
+        -0.69,
+        2.98,
+        3.27,
+        2.85,
+        2.35,
+        2.12,
+        0.75,
+        -0.6,
+        -0.56,
+        -1.5,
+        -1.73,
+        -3.43,
+        -6.24,
+        -8.88,
+        -10.14
+      ],
+      "std_spectral_delta_db": [
+        5.21,
+        5.35,
+        6.17,
+        4.5,
+        5.36,
+        6.27,
+        1.51,
+        1.94,
+        1.1,
+        3.53,
+        2.66,
+        1.31,
+        1.51,
+        4.37,
+        2.62,
+        1.42,
+        2.02,
+        2.33,
+        0.67,
+        1.33,
+        1.46,
+        1.19,
+        0.47,
+        1.14,
+        2.16,
+        3.24,
+        4.27,
+        4.37,
+        3.71
+      ],
+      "spectral_fit_err_before_db": 2.8,
+      "spectral_fit_err_after_db": 1.44,
+      "tdr_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": false,
+          "freq_hz": 30.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 45.0,
+          "gain_db": -2.46,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 451.8,
+          "gain_db": -4.0,
+          "q": 2.48
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 1344.5,
+          "gain_db": 1.0,
+          "q": 0.5
+        },
+        {
+          "band": 5,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 6416.0,
+          "gain_db": -4.0,
+          "q": 0.71
+        },
+        {
+          "band": 6,
+          "type": "lowpass",
+          "active": true,
+          "freq_hz": 15500.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "logic_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": false,
+          "freq_hz": 30.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 40.0,
+          "gain_db": -2.84,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 380.0,
+          "gain_db": -3.96,
+          "q": 1.37
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 891.2,
+          "gain_db": 4.0,
+          "q": 2.5
+        },
+        {
+          "band": 5,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 1672.8,
+          "gain_db": 3.2,
+          "q": 1.05
+        },
+        {
+          "band": 6,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 5722.4,
+          "gain_db": 1.81,
+          "q": 2.5
+        },
+        {
+          "band": 7,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 4500.0,
+          "gain_db": -4.0,
+          "q": 0.71
+        },
+        {
+          "band": 8,
+          "type": "lowpass",
+          "active": true,
+          "freq_hz": 15500.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "tdr_nova_settings": {
+        "bands": [
+          {
+            "slot": 1,
+            "type": "low_shelf",
+            "tdr_shape": "Low S",
+            "freq_hz": 45.0,
+            "gain_db": -2.46,
+            "q": 0.71
+          },
+          {
+            "slot": 2,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 451.8,
+            "gain_db": -4.0,
+            "q": 2.48
+          },
+          {
+            "slot": 3,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 1344.5,
+            "gain_db": 1.0,
+            "q": 0.5
+          },
+          {
+            "slot": 4,
+            "type": "high_shelf",
+            "tdr_shape": "High S",
+            "freq_hz": 6416.0,
+            "gain_db": -4.0,
+            "q": 0.71
+          }
+        ],
+        "hp": null,
+        "lp": {
+          "freq_hz": 15500.0,
+          "slope": 12
+        },
+        "comp": null
+      },
+      "pultec_settings": {
+        "plugin_key": "uad_pultec_eqp1a",
+        "plugin_name": "UADx Pultec EQP-1A EQ",
+        "low_freq": "60 CPS",
+        "lf_boost": "0.80",
+        "lf_atten": "1.00",
+        "high_freq": "10 KCS",
+        "hf_boost": "1.00",
+        "hf_q": "7.00"
+      },
+      "tape_settings": {
+        "plugin_key": "uad_oxide_tape",
+        "plugin_name": "UADx Oxide Tape Recorder",
+        "ips": "15 IPS",
+        "emphasis_eq": "CCIR",
+        "input_level": "1.2 dB",
+        "output_level": "-1.2 dB"
+      },
+      "comp": {
+        "enabled": true,
+        "reason": "Gentle middle-ground drum bus glue (2:1, 10ms attack, ~1.8 dB GR) tames sharp snare transients without over-compressing.",
+        "logic_model": "Studio VCA",
+        "alt_plugin": "UAD API 2500 / Arturia Comp VCA-65",
+        "threshold_db": -16.0,
+        "ratio": 2.0,
+        "attack_ms": 10.0,
+        "release_ms": 100.0,
+        "target_gr_db": 1.8,
+        "makeup_db": 1.3
+      },
+      "uad_comp_settings": {
+        "engine": "uad",
+        "plugin_key": "uad_api_2500",
+        "plugin_name": "UADx API 2500 Bus Compressor",
+        "threshold": "-7.9 dB",
+        "ratio": "2:1",
+        "attack": "10 ms",
+        "release": "0.1 s",
+        "knee": "Medium",
+        "thrust": "Med",
+        "type": "Old (FB)",
+        "gain": "1.4 dB",
+        "measured_gr_db": 1.79
+      },
+      "width": {
+        "enabled": false,
+        "side_gain_db": 0.01,
+        "side_multiplier": 1.001,
+        "spread_pct": 100,
+        "mono_sub_120hz": false,
+        "reverb_side_note": "Reference has +14.9 dB more stereo side energy (likely room/plate reverb or delay send)."
+      },
+      "presets": {}
+    },
+    "guitar": {
+      "bus_name": "guitar",
+      "song_count": 5,
+      "songs_included": [
+        "Factory Calibration"
+      ],
+      "anchor_note": "",
+      "relative_ref_lufs_db": -4.07,
+      "avg_spectral_delta_db": [
+        -9.84,
+        -9.4,
+        -9.2,
+        -9.51,
+        -9.99,
+        -9.73,
+        -8.44,
+        -7.06,
+        -2.71,
+        -0.46,
+        -2.07,
+        -1.98,
+        -2.06,
+        -2.32,
+        -0.27,
+        2.63,
+        3.64,
+        4.05,
+        4.15,
+        2.98,
+        1.4,
+        0.43,
+        -0.14,
+        -1.47,
+        -5.9,
+        -7.49,
+        -9.16,
+        -7.63,
+        0.28
+      ],
+      "std_spectral_delta_db": [
+        4.31,
+        4.95,
+        4.55,
+        4.21,
+        4.02,
+        3.3,
+        2.6,
+        2.32,
+        3.84,
+        1.96,
+        1.33,
+        1.79,
+        1.5,
+        1.83,
+        1.92,
+        1.67,
+        2.5,
+        1.17,
+        1.24,
+        1.01,
+        2.22,
+        3.5,
+        3.69,
+        3.8,
+        2.91,
+        3.54,
+        2.79,
+        4.06,
+        7.66
+      ],
+      "spectral_fit_err_before_db": 4.88,
+      "spectral_fit_err_after_db": 2.34,
+      "tdr_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": true,
+          "freq_hz": 100.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 145.0,
+          "gain_db": 2.5,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 165.0,
+          "gain_db": -4.0,
+          "q": 0.5
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 1385.0,
+          "gain_db": 4.0,
+          "q": 0.74
+        },
+        {
+          "band": 5,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 4200.0,
+          "gain_db": -4.0,
+          "q": 0.71
+        },
+        {
+          "band": 6,
+          "type": "lowpass",
+          "active": false,
+          "freq_hz": 16000.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "logic_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": true,
+          "freq_hz": 100.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 145.0,
+          "gain_db": 2.79,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 145.0,
+          "gain_db": -4.0,
+          "q": 0.5
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 1100.0,
+          "gain_db": 3.93,
+          "q": 1.41
+        },
+        {
+          "band": 5,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 2795.7,
+          "gain_db": 4.0,
+          "q": 0.67
+        },
+        {
+          "band": 6,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 6500.0,
+          "gain_db": -4.0,
+          "q": 0.5
+        },
+        {
+          "band": 7,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 5124.5,
+          "gain_db": -4.0,
+          "q": 0.71
+        },
+        {
+          "band": 8,
+          "type": "lowpass",
+          "active": false,
+          "freq_hz": 16000.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "tdr_nova_settings": {
+        "bands": [
+          {
+            "slot": 1,
+            "type": "low_shelf",
+            "tdr_shape": "Low S",
+            "freq_hz": 145.0,
+            "gain_db": 2.5,
+            "q": 0.71
+          },
+          {
+            "slot": 2,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 165.0,
+            "gain_db": -4.0,
+            "q": 0.5
+          },
+          {
+            "slot": 3,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 1385.0,
+            "gain_db": 4.0,
+            "q": 0.74
+          },
+          {
+            "slot": 4,
+            "type": "high_shelf",
+            "tdr_shape": "High S",
+            "freq_hz": 4200.0,
+            "gain_db": -4.0,
+            "q": 0.71
+          }
+        ],
+        "hp": {
+          "freq_hz": 100.0,
+          "slope": 12
+        },
+        "lp": null,
+        "comp": null
+      },
+      "pultec_settings": {},
+      "tape_settings": {},
+      "comp": {
+        "enabled": false,
+        "reason": "Bypassed on most songs (0/5 needed bus comp).",
+        "logic_model": "Studio FET",
+        "alt_plugin": "UAD 1176LN / Arturia Bus FORCE",
+        "threshold_db": 0.0,
+        "ratio": 2.5,
+        "attack_ms": 15.0,
+        "release_ms": 100.0,
+        "target_gr_db": 0.0,
+        "makeup_db": 0.0
+      },
+      "uad_comp_settings": {},
+      "width": {
+        "enabled": false,
+        "side_gain_db": 0.21,
+        "side_multiplier": 1.025,
+        "spread_pct": 102,
+        "mono_sub_120hz": false,
+        "reverb_side_note": "Reference has +30.9 dB more stereo side energy (likely room/plate reverb or delay send)."
+      },
+      "presets": {}
+    },
+    "keys": {
+      "bus_name": "keys",
+      "song_count": 5,
+      "songs_included": [
+        "Factory Calibration"
+      ],
+      "anchor_note": "",
+      "relative_ref_lufs_db": -6.71,
+      "avg_spectral_delta_db": [
+        -4.66,
+        -6.4,
+        -6.23,
+        -5.66,
+        -6.87,
+        -5.87,
+        -4.61,
+        -3.01,
+        -0.15,
+        -1.19,
+        -1.84,
+        -2.05,
+        -2.29,
+        -2.44,
+        -0.86,
+        0.44,
+        0.76,
+        1.67,
+        1.36,
+        0.79,
+        -0.22,
+        0.47,
+        1.37,
+        2.13,
+        3.34,
+        3.01,
+        3.62,
+        4.38,
+        5.4
+      ],
+      "std_spectral_delta_db": [
+        9.67,
+        6.69,
+        5.06,
+        5.23,
+        3.47,
+        3.24,
+        3.38,
+        3.97,
+        3.99,
+        2.19,
+        2.14,
+        2.66,
+        2.29,
+        1.52,
+        1.57,
+        0.32,
+        1.14,
+        1.28,
+        1.11,
+        1.1,
+        1.68,
+        1.42,
+        2.36,
+        3.8,
+        6.77,
+        8.9,
+        8.82,
+        8.85,
+        9.21
+      ],
+      "spectral_fit_err_before_db": 2.81,
+      "spectral_fit_err_after_db": 2.2,
+      "tdr_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": true,
+          "freq_hz": 100.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 145.0,
+          "gain_db": 4.0,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 176.0,
+          "gain_db": -3.07,
+          "q": 0.5
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 1289.8,
+          "gain_db": 2.05,
+          "q": 1.89
+        },
+        {
+          "band": 5,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 4736.1,
+          "gain_db": 4.0,
+          "q": 0.71
+        },
+        {
+          "band": 6,
+          "type": "lowpass",
+          "active": false,
+          "freq_hz": 16000.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "logic_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": true,
+          "freq_hz": 100.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 145.0,
+          "gain_db": 4.0,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 145.0,
+          "gain_db": -3.13,
+          "q": 0.72
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 455.3,
+          "gain_db": -2.37,
+          "q": 2.12
+        },
+        {
+          "band": 5,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 1268.1,
+          "gain_db": 1.92,
+          "q": 1.48
+        },
+        {
+          "band": 6,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 6031.8,
+          "gain_db": 1.5,
+          "q": 1.82
+        },
+        {
+          "band": 7,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 6357.3,
+          "gain_db": 4.0,
+          "q": 0.71
+        },
+        {
+          "band": 8,
+          "type": "lowpass",
+          "active": false,
+          "freq_hz": 16000.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "tdr_nova_settings": {
+        "bands": [
+          {
+            "slot": 1,
+            "type": "low_shelf",
+            "tdr_shape": "Low S",
+            "freq_hz": 145.0,
+            "gain_db": 4.0,
+            "q": 0.71
+          },
+          {
+            "slot": 2,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 176.0,
+            "gain_db": -3.07,
+            "q": 0.5
+          },
+          {
+            "slot": 3,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 1289.8,
+            "gain_db": 2.05,
+            "q": 1.89
+          },
+          {
+            "slot": 4,
+            "type": "high_shelf",
+            "tdr_shape": "High S",
+            "freq_hz": 4736.1,
+            "gain_db": 4.0,
+            "q": 0.71
+          }
+        ],
+        "hp": {
+          "freq_hz": 100.0,
+          "slope": 12
+        },
+        "lp": null,
+        "comp": null
+      },
+      "pultec_settings": {},
+      "tape_settings": {},
+      "comp": {
+        "enabled": true,
+        "reason": "Engaged on 2/5 calibration songs (weighted share 40%).",
+        "logic_model": "Vintage Opto",
+        "alt_plugin": "UAD Teletronix LA-2A / Ghz Tupe 3",
+        "threshold_db": -24.8,
+        "ratio": 2.0,
+        "attack_ms": 20.0,
+        "release_ms": 120.0,
+        "target_gr_db": 1.5,
+        "makeup_db": 1.1
+      },
+      "uad_comp_settings": {
+        "engine": "uad",
+        "plugin_key": "uad_la2a_silver",
+        "plugin_name": "UADx LA-2A Silver Compressor",
+        "mode": "Comp",
+        "peak_reduct": "24",
+        "gain": "23",
+        "measured_gr_db": 1.51
+      },
+      "width": {
+        "enabled": true,
+        "side_gain_db": -2.62,
+        "side_multiplier": 0.74,
+        "spread_pct": 74,
+        "mono_sub_120hz": true,
+        "reverb_side_note": "Reference has +7.0 dB more stereo side energy (likely room/plate reverb or delay send)."
+      },
+      "presets": {}
+    },
+    "percussion": {
+      "bus_name": "percussion",
+      "song_count": 1,
+      "songs_included": [
+        "Factory Calibration"
+      ],
+      "anchor_note": "",
+      "relative_ref_lufs_db": -8.15,
+      "avg_spectral_delta_db": [
+        -12.0,
+        -12.0,
+        -11.07,
+        -10.41,
+        -12.0,
+        -12.0,
+        -12.0,
+        -11.29,
+        -9.95,
+        -7.71,
+        -3.97,
+        -2.53,
+        -3.49,
+        -0.71,
+        0.0,
+        2.76,
+        7.84,
+        8.64,
+        6.38,
+        5.97,
+        4.55,
+        2.37,
+        -1.12,
+        -2.47,
+        -3.72,
+        -4.79,
+        -6.24,
+        -8.29,
+        -10.59
+      ],
+      "std_spectral_delta_db": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spectral_fit_err_before_db": 6.68,
+      "spectral_fit_err_after_db": 2.81,
+      "tdr_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": true,
+          "freq_hz": 100.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 180.0,
+          "gain_db": -2.43,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 165.0,
+          "gain_db": -4.0,
+          "q": 0.53
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 1443.3,
+          "gain_db": 4.0,
+          "q": 0.57
+        },
+        {
+          "band": 5,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 5020.1,
+          "gain_db": -4.0,
+          "q": 0.71
+        },
+        {
+          "band": 6,
+          "type": "lowpass",
+          "active": true,
+          "freq_hz": 15500.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "logic_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": true,
+          "freq_hz": 100.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 175.0,
+          "gain_db": -2.32,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 163.3,
+          "gain_db": -4.0,
+          "q": 0.5
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 1100.0,
+          "gain_db": 4.0,
+          "q": 1.17
+        },
+        {
+          "band": 5,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 1831.9,
+          "gain_db": 4.0,
+          "q": 0.62
+        },
+        {
+          "band": 6,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 6498.6,
+          "gain_db": -2.89,
+          "q": 0.82
+        },
+        {
+          "band": 7,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 6109.5,
+          "gain_db": -4.0,
+          "q": 0.71
+        },
+        {
+          "band": 8,
+          "type": "lowpass",
+          "active": true,
+          "freq_hz": 15500.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "tdr_nova_settings": {
+        "bands": [
+          {
+            "slot": 1,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 165.0,
+            "gain_db": -4.0,
+            "q": 0.53
+          },
+          {
+            "slot": 2,
+            "type": "low_shelf",
+            "tdr_shape": "Low S",
+            "freq_hz": 180.0,
+            "gain_db": -2.43,
+            "q": 0.71
+          },
+          {
+            "slot": 3,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 1443.3,
+            "gain_db": 4.0,
+            "q": 0.57
+          },
+          {
+            "slot": 4,
+            "type": "high_shelf",
+            "tdr_shape": "High S",
+            "freq_hz": 5020.1,
+            "gain_db": -4.0,
+            "q": 0.71
+          }
+        ],
+        "hp": {
+          "freq_hz": 100.0,
+          "slope": 12
+        },
+        "lp": {
+          "freq_hz": 15500.0,
+          "slope": 12
+        },
+        "comp": null
+      },
+      "pultec_settings": {},
+      "tape_settings": {},
+      "comp": {
+        "enabled": false,
+        "reason": "Bypassed on most songs (0/1 needed bus comp).",
+        "logic_model": "Studio VCA",
+        "alt_plugin": "UAD API 2500",
+        "threshold_db": 0.0,
+        "ratio": 2.5,
+        "attack_ms": 15.0,
+        "release_ms": 100.0,
+        "target_gr_db": 0.0,
+        "makeup_db": 0.0
+      },
+      "uad_comp_settings": {},
+      "width": {
+        "enabled": false,
+        "side_gain_db": 0.0,
+        "side_multiplier": 1.0,
+        "spread_pct": 100,
+        "mono_sub_120hz": false,
+        "reverb_side_note": "Reference has +16.9 dB more stereo side energy (likely room/plate reverb or delay send)."
+      },
+      "presets": {}
+    },
+    "sax": {
+      "bus_name": "sax",
+      "song_count": 1,
+      "songs_included": [
+        "Factory Calibration"
+      ],
+      "anchor_note": "",
+      "relative_ref_lufs_db": -2.4,
+      "avg_spectral_delta_db": [
+        -5.18,
+        -12.0,
+        -7.81,
+        5.78,
+        -8.61,
+        -3.1,
+        -2.99,
+        -5.16,
+        -1.56,
+        -0.39,
+        -0.22,
+        -0.58,
+        0.0,
+        1.4,
+        1.83,
+        1.88,
+        1.9,
+        2.8,
+        1.88,
+        0.63,
+        -0.72,
+        -0.24,
+        -1.02,
+        -1.67,
+        -4.54,
+        -8.85,
+        -12.0,
+        -12.0,
+        -12.0
+      ],
+      "std_spectral_delta_db": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spectral_fit_err_before_db": 4.4,
+      "spectral_fit_err_after_db": 2.79,
+      "tdr_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": true,
+          "freq_hz": 100.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 145.0,
+          "gain_db": 3.81,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 699.0,
+          "gain_db": 1.89,
+          "q": 2.5
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 1336.0,
+          "gain_db": 3.0,
+          "q": 1.91
+        },
+        {
+          "band": 5,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 4200.0,
+          "gain_db": -4.0,
+          "q": 0.71
+        },
+        {
+          "band": 6,
+          "type": "lowpass",
+          "active": true,
+          "freq_hz": 15500.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "logic_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": true,
+          "freq_hz": 100.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 145.0,
+          "gain_db": 4.0,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 145.0,
+          "gain_db": -4.0,
+          "q": 1.21
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 929.0,
+          "gain_db": 2.14,
+          "q": 0.82
+        },
+        {
+          "band": 5,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 2784.7,
+          "gain_db": 2.39,
+          "q": 0.69
+        },
+        {
+          "band": 6,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 6500.0,
+          "gain_db": -4.0,
+          "q": 0.5
+        },
+        {
+          "band": 7,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 5302.1,
+          "gain_db": -4.0,
+          "q": 0.71
+        },
+        {
+          "band": 8,
+          "type": "lowpass",
+          "active": true,
+          "freq_hz": 15500.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "tdr_nova_settings": {
+        "bands": [
+          {
+            "slot": 1,
+            "type": "low_shelf",
+            "tdr_shape": "Low S",
+            "freq_hz": 145.0,
+            "gain_db": 3.81,
+            "q": 0.71
+          },
+          {
+            "slot": 2,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 699.0,
+            "gain_db": 1.89,
+            "q": 2.5
+          },
+          {
+            "slot": 3,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 1336.0,
+            "gain_db": 3.0,
+            "q": 1.91
+          },
+          {
+            "slot": 4,
+            "type": "high_shelf",
+            "tdr_shape": "High S",
+            "freq_hz": 4200.0,
+            "gain_db": -4.0,
+            "q": 0.71
+          }
+        ],
+        "hp": {
+          "freq_hz": 100.0,
+          "slope": 12
+        },
+        "lp": {
+          "freq_hz": 15500.0,
+          "slope": 12
+        },
+        "comp": null
+      },
+      "pultec_settings": {},
+      "tape_settings": {},
+      "comp": {
+        "enabled": false,
+        "reason": "Bypassed on most songs (0/1 needed bus comp).",
+        "logic_model": "Studio FET",
+        "alt_plugin": "UAD Teletronix LA-2A / 1176",
+        "threshold_db": 0.0,
+        "ratio": 3.0,
+        "attack_ms": 10.0,
+        "release_ms": 80.0,
+        "target_gr_db": 0.0,
+        "makeup_db": 0.0
+      },
+      "uad_comp_settings": {},
+      "width": {
+        "enabled": false,
+        "side_gain_db": 0.0,
+        "side_multiplier": 1.0,
+        "spread_pct": 100,
+        "mono_sub_120hz": false,
+        "reverb_side_note": "Reference has +25.5 dB more stereo side energy (likely room/plate reverb or delay send)."
+      },
+      "presets": {}
+    },
+    "strings": {
+      "bus_name": "strings",
+      "song_count": 1,
+      "songs_included": [
+        "Factory Calibration"
+      ],
+      "anchor_note": "",
+      "relative_ref_lufs_db": -2.56,
+      "avg_spectral_delta_db": [
+        -12.0,
+        -12.0,
+        -12.0,
+        -11.52,
+        -8.46,
+        -6.78,
+        -7.1,
+        -8.06,
+        -6.71,
+        -3.54,
+        -3.29,
+        -5.05,
+        0.0,
+        -1.9,
+        -1.9,
+        0.02,
+        2.14,
+        0.87,
+        0.16,
+        -0.2,
+        1.25,
+        2.18,
+        3.34,
+        2.0,
+        1.11,
+        -2.01,
+        -2.17,
+        -1.05,
+        0.83
+      ],
+      "std_spectral_delta_db": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spectral_fit_err_before_db": 4.32,
+      "spectral_fit_err_after_db": 1.68,
+      "tdr_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": true,
+          "freq_hz": 100.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 145.0,
+          "gain_db": 1.97,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 165.0,
+          "gain_db": -4.0,
+          "q": 0.5
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 4118.5,
+          "gain_db": 4.0,
+          "q": 1.23
+        },
+        {
+          "band": 5,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 4846.1,
+          "gain_db": -2.02,
+          "q": 0.71
+        },
+        {
+          "band": 6,
+          "type": "lowpass",
+          "active": false,
+          "freq_hz": 16000.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "logic_eq_bands": [
+        {
+          "band": 1,
+          "type": "highpass",
+          "active": true,
+          "freq_hz": 100.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        },
+        {
+          "band": 2,
+          "type": "low_shelf",
+          "active": true,
+          "freq_hz": 145.0,
+          "gain_db": 2.55,
+          "q": 0.71
+        },
+        {
+          "band": 3,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 145.0,
+          "gain_db": -4.0,
+          "q": 0.75
+        },
+        {
+          "band": 4,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 350.0,
+          "gain_db": -2.44,
+          "q": 0.5
+        },
+        {
+          "band": 5,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 1000.0,
+          "gain_db": 3.08,
+          "q": 2.29
+        },
+        {
+          "band": 6,
+          "type": "bell",
+          "active": true,
+          "freq_hz": 4132.9,
+          "gain_db": 4.0,
+          "q": 1.37
+        },
+        {
+          "band": 7,
+          "type": "high_shelf",
+          "active": true,
+          "freq_hz": 5063.5,
+          "gain_db": -1.94,
+          "q": 0.71
+        },
+        {
+          "band": 8,
+          "type": "lowpass",
+          "active": false,
+          "freq_hz": 16000.0,
+          "gain_db": 0.0,
+          "q": 0.71,
+          "slope": 12
+        }
+      ],
+      "tdr_nova_settings": {
+        "bands": [
+          {
+            "slot": 1,
+            "type": "low_shelf",
+            "tdr_shape": "Low S",
+            "freq_hz": 145.0,
+            "gain_db": 1.97,
+            "q": 0.71
+          },
+          {
+            "slot": 2,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 165.0,
+            "gain_db": -4.0,
+            "q": 0.5
+          },
+          {
+            "slot": 3,
+            "type": "bell",
+            "tdr_shape": "Bell",
+            "freq_hz": 4118.5,
+            "gain_db": 4.0,
+            "q": 1.23
+          },
+          {
+            "slot": 4,
+            "type": "high_shelf",
+            "tdr_shape": "High S",
+            "freq_hz": 4846.1,
+            "gain_db": -2.02,
+            "q": 0.71
+          }
+        ],
+        "hp": {
+          "freq_hz": 100.0,
+          "slope": 12
+        },
+        "lp": null,
+        "comp": null
+      },
+      "pultec_settings": {},
+      "tape_settings": {},
+      "comp": {
+        "enabled": false,
+        "reason": "Bypassed on most songs (0/1 needed bus comp).",
+        "logic_model": "Studio VCA",
+        "alt_plugin": "UAD API 2500",
+        "threshold_db": 0.0,
+        "ratio": 2.5,
+        "attack_ms": 15.0,
+        "release_ms": 100.0,
+        "target_gr_db": 0.0,
+        "makeup_db": 0.0
+      },
+      "uad_comp_settings": {},
+      "width": {
+        "enabled": true,
+        "side_gain_db": 1.84,
+        "side_multiplier": 1.236,
+        "spread_pct": 124,
+        "mono_sub_120hz": false,
+        "reverb_side_note": ""
+      },
+      "presets": {}
+    }
+  }
+}

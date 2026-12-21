@@ -1,0 +1,62 @@
+name: Build and Release
+
+# Pushing a version tag (for example v1.0.0) builds the Mac and Windows apps,
+# checks that each one starts, and attaches both zips to the GitHub release.
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-mac:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: pip install -r packaging/requirements.txt
+      - name: Build app
+        run: packaging/build_mac.sh "${{ github.ref_name }}"
+        env:
+          PYTHON: python
+      - name: Check the app starts
+        run: python packaging/smoke_test.py "packaging/dist/Stellar Theory Studio.app/Contents/MacOS/Stellar Theory Studio"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mac
+          path: packaging/dist/*-mac.zip
+      - if: startsWith(github.ref, 'refs/tags/')
+        uses: ncipollo/release-action@v1
+        with:
+          artifacts: packaging/dist/*-mac.zip
+          allowUpdates: true
+          omitBodyDuringUpdate: true
+
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: pip install -r packaging/requirements.txt
+      - name: Build app
+        run: packaging\build_windows.bat "${{ github.ref_name }}"
+        shell: cmd
+      - name: Check the app starts
+        run: python packaging/smoke_test.py "packaging/dist/Stellar Theory Studio/Stellar Theory Studio.exe"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: packaging/dist/*-windows.zip
+      - if: startsWith(github.ref, 'refs/tags/')
+        uses: ncipollo/release-action@v1
+        with:
+          artifacts: packaging/dist/*-windows.zip
+          allowUpdates: true
+          omitBodyDuringUpdate: true

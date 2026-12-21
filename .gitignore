@@ -1,0 +1,31 @@
+# Installed packages, caches and builds
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+*.log
+
+# Computer-specific files
+.DS_Store
+.claude/settings.local.json
+
+# Large source art and audio renders (back these up separately)
+/artwork/
+/rough_mix/**/*.wav
+
+# Packaging output
+/packaging/build/
+/packaging/dist/
+
+# Rough Mix outputs from your own songs (prefs, templates and renders stay local)
+/rough_mix/*_out/
+/rough_mix/coyote_blind_test/
+/rough_mix/custom_templates/
+/rough_mix/defaults/user_plugin_prefs.json

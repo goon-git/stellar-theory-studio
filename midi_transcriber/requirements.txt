@@ -1,0 +1,5 @@
+# Stellar Theory Lead Sheet Generator — ST-TOOLS-002
+# Python 3.8+  |  No third-party packages required for core functionality.
+# Pillow is optional — only needed to display the Stellar Theory logo in the GUI.
+
+Pillow>=9.0.0    # optional — logo display in GUI

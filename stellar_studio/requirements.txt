@@ -1,0 +1,16 @@
+# Core unified desktop shell
+pywebview>=5.0
+-e ../stellar_common
+
+# Engine dependencies for Phase 1 & Phase 2 tools
+soundfile>=0.12.1
+numpy>=1.24.0
+scipy>=1.10.0
+librosa>=0.10.0
+Pillow>=10.1.0
+PyYAML>=6.0
+
+# Rough Mix Studio (ST-11)
+pedalboard>=0.9.10
+pyloudnorm>=0.1.1
+

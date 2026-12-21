@@ -1,0 +1,13 @@
+# Everything Stellar Theory Studio needs to build the downloadable app.
+# FFmpeg, LilyPond and Demucs are separate installs that the app finds at runtime.
+pywebview>=6.0
+numpy>=1.24
+scipy>=1.10
+soundfile>=0.12.1
+librosa>=0.10
+Pillow>=10.1
+PyYAML>=6.0
+pedalboard>=0.9.10
+pyloudnorm>=0.1.1
+pydub>=0.25
+pyinstaller>=6.16

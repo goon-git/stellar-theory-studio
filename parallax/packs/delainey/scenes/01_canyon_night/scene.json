@@ -1,0 +1,6 @@
+{
+  "orbit": true,
+  "hud": true,
+  "sprite": "_sprite.png",
+  "sprite_frames": 6
+}
